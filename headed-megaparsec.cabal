@@ -6,6 +6,7 @@ synopsis: More informative parser
 description:
   @headed-megaparsec@ provides a headed parsing abstraction over Megaparsec
   parsers, producing more informative errors for complex parser compositions.
+
 homepage: https://github.com/nikita-volkov/headed-megaparsec
 bug-reports: https://github.com/nikita-volkov/headed-megaparsec/issues
 author: Nikita Volkov <nikita.y.volkov@mail.ru>
